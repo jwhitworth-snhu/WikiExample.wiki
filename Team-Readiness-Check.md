@@ -25,7 +25,7 @@
 > </table>
 >
 > <h3>Development Priorities</h3>
-> <p><em>Develop shared priorities that could inform the Studio Team's project pillars as development planning continues.</em></p>
+> <p><em>Develop three shared priorities that could inform the Studio Team's project pillars as development planning continues.</em></p>
 >
 > <table>
 > <tr>
