@@ -8,8 +8,6 @@
 > <details> 
 > <summary><strong>Click for Studio Team Proposal</strong></summary> 
 > 
-> <div> 
-> 
 > ## Vision 
 > 
 > <em>Define the shared vision for your Studio Team's proposed game concept.</em> 
@@ -77,7 +75,5 @@
 > ### Evidence Supporting the Proposed Direction 
 > 
 > [Insert your response here.] 
-> 
-> </div> 
 > 
 > </details> 
