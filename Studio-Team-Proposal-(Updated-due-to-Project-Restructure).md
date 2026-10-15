@@ -1,9 +1,7 @@
 > [!IMPORTANT] 
-> # Prototype Gate: Pre-Production Review 
+> # Studio Team Proposal 
 > 
-> ## Studio Team Proposal 
-> 
-> <em>Complete this page collaboratively as the Studio Team Proposal for the Pre-Production Review and final project. This page documents the shared project direction your Studio Team will use when completing individual Pre-Production Plans.</em> 
+> <em>Complete this page collaboratively to document your Studio Team's shared project direction for the Pre-Production Review. Continue using this page throughout the development cycle, making relevant refinements as appropriate for Part One of the final project.</em> 
 > 
 > <details> 
 > <summary><strong>Click for Studio Team Proposal</strong></summary> 
